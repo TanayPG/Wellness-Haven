@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Tracker | Wellness Haven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Wellness Haven</a>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="mood.html">Mood</a></li>
+        <li><a href="breathing.html">Breathe</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="goals.html">Goals</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mood Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Mood Check-In</h1>
+      <p>How are you feeling right now?</p>
+    </div>
+  </section>
+
+  <!-- Mood Tracker Section -->
+  <section class="section">
+    <div class="container">
+      <h2>Today's Mood</h2>
+      <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem; color: #78909C;">
+        Honest self-awareness is the first step to emotional balance.
+      </p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>🌞 Happy</h3>
+          <p>Feeling positive and energized</p>
+          <button class="mood-btn happy" data-mood="happy">Select Happy</button>
+        </div>
+        <div class="feature-card">
+          <h3>😢 Sad</h3>
+          <p>Needing comfort and care</p>
+          <button class="mood-btn sad" data-mood="sad">Select Sad</button>
+        </div>
+        <div class="feature-card">
+          <h3>😰 Stressed</h3>
+          <p>Overwhelmed, need relief</p>
+          <button class="mood-btn stressed" data-mood="stressed">Select Stressed</button>
+        </div>
+        <div class="feature-card">
+          <h3>☺️ Calm</h3>
+          <p>Peaceful and centered</p>
+          <button class="mood-btn calm" data-mood="calm">Select Calm</button>
+        </div>
+      </div>
+      <div id="mood-message" style="text-align: center; margin-top: 3rem; padding: 2rem; background: rgba(255,255,255,0.8); border-radius: 20px; min-height: 60px; font-size: 1.2rem;"></div>
+    </div>
+  </section>
+
+  <div class="quote" id="daily-quote" style="margin: 3rem auto; max-width: 800px;">
+    Take a moment to breathe before choosing.
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>💙 Wellness Haven — Made for MYP 4 Design. Data stays private.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>
+    // Page-specific: Auto-scroll to mood section
+    window.scrollTo(0, 200);
+  </script>
+</body>
+</html>

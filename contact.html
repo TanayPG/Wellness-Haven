@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Wellness Haven</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">Wellness Haven</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="hero" style="height: 60vh; margin-top: 70px;">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>Ready to start your fitness journey? Contact us today.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="font-size: 4rem; color: #4CAF50;"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Location</h3>
+                    <p>123 Fitness Street<br>Wellness City, WC 12345</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="font-size: 4rem; color: #2196F3;"><i class="fas fa-phone"></i></div>
+                    <h3>Phone</h3>
+                    <p>(555) 123-4567<br>Available 9AM-7PM</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="font-size: 4rem; color: #4CAF50;"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p>hello@wellnesshaven.com<br>Reply within 24hrs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section" style="background: #f5f5f5;">
+        <div class="container">
+            <h2 class="section-title">Send us a Message</h2>
+            <form class="contact-form" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Interested In</label>
+                    <select id="service" name="service" style="width:100%; padding:12px; border:2px solid #ddd; border-radius:8px;">
+                        <option>Strength Training</option>
+                        <option>Cardio</option>
+                        <option>Nutrition</option>
+                        <option>Group Classes</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width:100%;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Wellness Haven. All rights reserved. | <a href="index.html">Back to Home</a></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>

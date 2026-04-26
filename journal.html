@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal | Wellness Haven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Wellness Haven</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mood.html">Mood</a></li>
+        <li><a href="breathing.html">Breathe</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="goals.html">Goals</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Journal Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Your Private Journal</h1>
+      <p>Safe space for your thoughts. Saved only on your device.</p>
+    </div>
+  </section>
+
+  <!-- Journal Section -->
+  <section class="section">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto;">
+        <textarea 
+          id="journal-input" 
+          class="journal-input" 
+          placeholder="Dear Journal, today I felt... I learned... I'm grateful for... Tomorrow I hope to..."
+          rows="8"
+          style="margin-bottom: 2rem;"
+        ></textarea>
+        <div style="text-align: center;">
+          <button id="journal-save" class="btn-primary" style="padding: 15px 40px;">Save Entry</button>
+        </div>
+      </div>
+      
+      <h3 style="text-align: center; margin: 4rem 0 2rem; color: #1976D2;">Recent Entries</h3>
+      <div id="journal-display" style="max-width: 800px; margin: 0 auto;">
+        <p style="text-align: center; color: #78909C; font-style: italic;">
+          Your reflections will appear here. Everything stays private.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote" style="margin: 4rem auto; max-width: 700px;">
+    "Journaling is like whispering to one's self and listening at the same time." — Mina Murray
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>💙 Wellness Haven — Private, persistent journaling. MYP 4 Design.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
